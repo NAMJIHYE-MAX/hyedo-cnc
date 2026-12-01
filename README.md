@@ -17,6 +17,12 @@ HYEDO C&C Co., Ltd. 공식 홈페이지 (정적 사이트, GitHub Pages).
 | `assets/js/main.js` | 헤더 그림자, 모바일 메뉴, 스크롤 등장 |
 | `assets/img/favicon.svg` | 파비콘 |
 
+## 2026-12-02 부설 연구소 명칭 통일 (대표 지시)
+
+- 부설 연구소 공식 명칭을 **국문 `미래도시연구소` · 영문 `Future Urban Institute` · 약칭 `FUI`**로 확정했습니다.
+- 바뀐 곳: 국문·영문 메타 설명·키워드, JSON-LD `subOrganization.name`, 히어로 지표(`미래도시연구소 출범` / `FUI launched`), 사업분야 03 제목의 영문 부기(`Future City Research · FUI`)·본문, 대표 인사말 3문단, 문의 카드, `privacy.html` 8항의 외부 링크 설명.
+- 사업 축 이름 `미래도시 연구` / `Future City Research`(회사 사업분야 03)와 회사 소개 문구는 연구소 명칭이 아니므로 그대로 두었습니다. HISTORY(4행)와 연혁은 건드리지 않았습니다.
+
 ## 지킬 것
 
 - 이 사이트는 **(주)혜도씨앤씨 단독** 공식 페이지입니다. 혜도건설(주)·아림종합건설 등 다른 가족 법인을
