@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://namjihye-max.github.io/hyedo-cnc/</loc>
+    <loc>https://cnc.hyedo.com/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://namjihye-max.github.io/hyedo-cnc/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://namjihye-max.github.io/hyedo-cnc/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cnc.hyedo.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cnc.hyedo.com/en.html"/>
   </url>
   <url>
-    <loc>https://namjihye-max.github.io/hyedo-cnc/en.html</loc>
+    <loc>https://cnc.hyedo.com/en.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://namjihye-max.github.io/hyedo-cnc/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://namjihye-max.github.io/hyedo-cnc/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cnc.hyedo.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cnc.hyedo.com/en.html"/>
   </url>
   <url>
-    <loc>https://namjihye-max.github.io/hyedo-cnc/privacy.html</loc>
+    <loc>https://cnc.hyedo.com/privacy.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

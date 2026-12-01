@@ -2,9 +2,9 @@
 
 HYEDO C&C Co., Ltd. 공식 홈페이지 (정적 사이트, GitHub Pages).
 
-- 운영 주소: https://namjihye-max.github.io/hyedo-cnc/
-- 영문: https://namjihye-max.github.io/hyedo-cnc/en.html
-- 개인정보처리방침: https://namjihye-max.github.io/hyedo-cnc/privacy.html
+- 운영 주소: https://cnc.hyedo.com/
+- 영문: https://cnc.hyedo.com/en.html
+- 개인정보처리방침: https://cnc.hyedo.com/privacy.html
 
 ## 구성
 

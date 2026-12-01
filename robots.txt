@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://namjihye-max.github.io/hyedo-cnc/sitemap.xml
+Sitemap: https://cnc.hyedo.com/sitemap.xml
