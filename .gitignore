@@ -1,0 +1,5 @@
+# build artifacts (not part of the published site)
+shots/
+live/
+*.py
+og.html
