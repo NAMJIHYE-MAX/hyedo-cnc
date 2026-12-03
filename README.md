@@ -41,3 +41,9 @@ HYEDO C&C Co., Ltd. 공식 홈페이지 (정적 사이트, GitHub Pages).
 
 HTML을 직접 고친 뒤 커밋·푸시하면 GitHub Pages에 1~2분 내 반영됩니다.
 색·여백은 `assets/css/style.css` 상단의 변수에서 바꿉니다.
+
+
+## 2026-12-03 타사 교차 링크 제거 (법인 단독 화면)
+
+- 사업분야 03과 문의 카드에서 `lab.hyedo.com`(연구소 홈페이지)으로 나가던 링크와 JSON-LD `subOrganization.url`을 삭제했습니다. 부설 연구소는 회사 사업 설명으로만 남기고 외부 연결은 두지 않습니다.
+- `privacy.html` 8항의 외부 사이트 예시에서 연구소 홈페이지 문구를 뺐습니다(연결이 없어졌으므로).
